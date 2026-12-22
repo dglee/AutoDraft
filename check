@@ -1,4 +1,5 @@
 List<string> uuidList = new List<string>
 {
     "79B44778-155A-B6DD-5655-D45D64A7266F", // DESKTOP-LQ1B3VG
+    "03FF0210-04E0-0594-A206-F90700080009", // AZA설계-김영우
 };
